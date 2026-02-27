@@ -1,0 +1,30 @@
+# NGC 6240 S line fluxes -*- mode: org -*-
+# JWST/MIRI fluxes from Hermosa Muñoz et al. (2025)
+# https://ui.adsabs.harvard.edu/abs/2025A%26A...693A.321H/abstract
+# wl is in micron, m1 (1st moment or average wavelength) and m2 (2nd moment or average sigma) in km/s
+# Fluxes F and I, and their associated errors, are in 1.e-17 W/m2 = 1.e-14 erg/cm2/s
+# F corresponds to the numerical integration, I corresponds to the best Gaussian fit
+# Vel, Sig, FWHM and their corresponding errors are in km/s
+# Amplitude, Height and their corresponding errors are in mJy
+# For errors equal to 0.0, the value of the corresponding quantity has been set to -3sigma
+# 
+| Line     |        wl |         F |       eF |   I |  eI |
+|----------+-----------+-----------+----------+-----+-----|
+| fe2_5.3  |  5.340169 |  835.6e-2 |  14.9e-2 | 0.0 | 0.0 |
+| mg5_5.6  |   5.60985 |   13.1e-2 |   0.5e-2 | 0.0 | 0.0 |
+| ni2_6.6  |     6.636 |  142.5e-2 |   5.7e-2 | 0.0 | 0.0 |
+| fe2_6.7  |  6.721283 |   54.6e-2 |   4.4e-2 | 0.0 | 0.0 |
+| ar2_7.0  |  6.985274 | 2034.6e-2 | 211.6e-2 | 0.0 | 0.0 |
+| na3_7.3  |    7.3177 |   12.4e-2 |   3.5e-2 | 0.0 | 0.0 |
+| pfund_a  | 7.4598577 |   65.4e-2 |   1.2e-2 | 0.0 | 0.0 |
+| ne6_7.7  |    7.6524 |   24.1e-2 |   3.1e-2 | 0.0 | 0.0 |
+| ar3_9.0  |   8.99138 |   93.4e-2 |   9.7e-2 | 0.0 | 0.0 |
+| s4_10.5  |   10.5105 |   43.9e-2 |   7.5e-2 | 0.0 | 0.0 |
+| ne2_12.8 |  12.81355 | 4492.9e-2 | 342.2e-2 | 0.0 | 0.0 |
+| ne5_14.3 |   14.3217 |   16.4e-2 |   2.6e-2 | 0.0 | 0.0 |
+| cl2_14.4 |   14.3678 |   47.1e-2 |   3.3e-2 | 0.0 | 0.0 |
+| ne3_15.6 |   15.5551 | 1110.9e-2 |  73.2e-2 | 0.0 | 0.0 |
+| fe2_17.9 | 17.935950 |   87.3e-2 |  33.1e-2 | 0.0 | 0.0 |
+| s3_18.7  |    18.713 |  301.7e-2 |  23.0e-2 | 0.0 | 0.0 |
+| o4_25.9  |   25.8903 |  162.9e-2 |  21.5e-2 | 0.0 | 0.0 |
+| fe2_26.0 | 25.988290 |  289.6e-2 |  20.7e-2 | 0.0 | 0.0 |

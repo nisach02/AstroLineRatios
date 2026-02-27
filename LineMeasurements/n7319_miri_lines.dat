@@ -1,0 +1,31 @@
+# NGC7319 -*- mode: org -*-
+# JWST/MIRI nuclear spectrum from Pereira-Santaella et al. (2022)
+# https://ui.adsabs.harvard.edu/abs/2022A%26A...665L..11P/abstract
+# wl are in micron, fluxes are in 1.e-17 W/m2 = 1.e-14 erg/s/cm2
+# IP: the ionization potential
+# F: the flux of each emission line using a multi gaussian fit with units of 1e-14 erg/s/cm^2
+# eF: the standard deviation of the flux measurements using a MC process. units in 1e-14 erg/s/cm^2
+# SN: the Int_Flux / Int_Flux_STD. (Many Galaxies dont have great [Ne VI] measurements, as highlighted by their S/N)
+# When the associated error is 0.0, the corresponding quantity value is set to -3sigma
+#
+| Line     |        wl |        IP |       F |     eF |   I |  eI |
+|----------+-----------+-----------+---------+--------+-----+-----|
+| mg7_5.5  |  5.503200 |    186.51 |   0.195 |  0.015 | 0.0 | 0.0 |
+| mg5_5.6  |  5.609850 |    109.24 |   0.345 |  0.013 | 0.0 | 0.0 |
+| ar2_7.0  |  6.985274 |     15.76 |   0.871 |  0.018 | 0.0 | 0.0 |
+| na3_7.3  |  7.317700 |     47.29 |   0.086 |  0.011 | 0.0 | 0.0 |
+| h1_7.5   | 7.4598577 |        -- |   0.072 |  0.012 | 0.0 | 0.0 |
+| ne6_7.7  |    7.6524 |   126.247 |   2.084 |  0.016 | 0.0 | 0.0 |
+| ar5_7.9  |  7.901600 |     59.81 |  0.1162 | 0.0085 | 0.0 | 0.0 |
+| ar3_9.0  |  8.991380 |     27.63 |   0.625 |  0.011 | 0.0 | 0.0 |
+| mg7_9.0  |  9.009000 |    186.51 | -0.0276 |    0.0 | 0.0 | 0.0 |
+| s4_10.5  | 10.510500 |     34.79 |   2.200 |  0.019 | 0.0 | 0.0 |
+| h1_12.4  | 12.371898 |        -- | -0.0151 |    0.0 | 0.0 | 0.0 |
+| ne2_12.8 | 12.813548 | 21.564541 |   2.221 |  0.033 | 0.0 | 0.0 |
+| ar5_13.1 | 13.102200 |     59.81 |   0.171 |  0.015 | 0.0 | 0.0 |
+| mg5_13.5 | 13.521300 |    109.24 | -0.0275 |    0.0 | 0.0 | 0.0 |
+| ne5_14.3 |  14.32172 |     97.19 |   2.134 |  0.014 | 0.0 | 0.0 |
+| ne3_15.6 |   15.5551 |    40.963 |   4.625 |  0.032 | 0.0 | 0.0 |
+| s3_18.7  | 18.713000 |     23.34 |   2.185 |  0.018 | 0.0 | 0.0 |
+| ne5_24.3 |    24.318 |     97.19 |   3.123 |  0.104 | 0.0 | 0.0 |
+| o4_25.9  |   25.8903 |  54.93554 |  11.672 |  0.049 | 0.0 | 0.0 |

@@ -1,0 +1,18 @@
+# M83 line fluxes -*- mode: org -*-
+# JWST/MIRI fluxes from Hernandez et al. (2025)
+# https://arxiv.org/abs/2502.17621
+# wl is in micron, m1 (1st moment or average wavelength) and m2 (2nd moment or average sigma) in km/s
+# Fluxes F and I, and their associated errors, are in 1.e-17 W/m2 = 1.e-14 erg/cm2/s
+# F corresponds to the numerical integration, I corresponds to the best Gaussian fit
+# Vel, Sig, FWHM and their corresponding errors are in km/s
+# Amplitude, Height and their corresponding errors are in mJy
+# For errors equal to 0.0, the value of the corresponding quantity has been set to -3sigma
+# 
+| Line     |       wl |        F |      eF |   I |  eI |
+|----------+----------+----------+---------+-----+-----|
+| s4_10.5  |  10.5105 |  62.9e-3 |  1.8e-3 | 0.0 | 0.0 |
+| ne2_12.8 | 12.81355 | 996.0e-3 | 32.6e-3 | 0.0 | 0.0 |
+| ne5_14.3 |  14.3217 |  5.32e-3 |  1.4e-3 | 0.0 | 0.0 |
+| ne3_15.6 |  15.5551 | 302.0e-3 |  4.9e-3 | 0.0 | 0.0 |
+| s3_18.7  |   18.713 | 314.0e-3 | 30.0e-3 | 0.0 | 0.0 |
+#| ne6_7.7  |   7.6524 |   |    | 0.0 | 0.0 |

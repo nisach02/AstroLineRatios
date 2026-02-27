@@ -1,0 +1,26 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Models
+CloudyOutput/
+processed_data/*.npy
+model.pkl
+scaler.pkl
+features.txt
+
+# Environment
+.venv/
+env/
+venv/
+.env
+
+# Plotting Output
+*.png
+model_report.txt
+
+# OS and IDE
+.DS_Store
+.vscode/
+.idea/
