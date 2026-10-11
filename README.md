@@ -19,7 +19,7 @@ This repository provides a complete toolkit for:
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/AstroLineRatios.git
+git clone https://github.com/nischal-acharya27/AstroLineRatios.git
 cd AstroLineRatios
 
 # Install dependencies
